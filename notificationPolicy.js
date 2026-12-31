@@ -6,6 +6,9 @@ export const BATTERY_WAIT_MS = 8000;
 // If the battery arrives after the "connected" notification was shown, update
 // that notification in place for this long instead of showing a new one.
 export const LATE_BATTERY_WINDOW_MS = 60000;
+// Readings can bounce around the threshold (headsets often report coarse
+// steps), so a warning rearms only this many points above it.
+export const REARM_MARGIN = 5;
 
 // The runtime owns the timers and notification API; this class owns their policy.
 export class NotificationPolicy {
@@ -53,7 +56,7 @@ export class NotificationPolicy {
             const previous = this._devices.get(device.path);
             let warned = previous?.warned ?? false;
             // Missing battery information does not rearm a warning.
-            if (device.battery !== null && device.battery > threshold)
+            if (device.battery !== null && device.battery > threshold + REARM_MARGIN)
                 warned = false;
             if (notifications && device.battery !== null && device.battery <= threshold && !warned) {
                 this._notify('low-battery', device);
