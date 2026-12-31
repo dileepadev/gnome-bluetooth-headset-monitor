@@ -4,7 +4,7 @@ Release v1.1.1 is tracked in [issue #4](https://github.com/dileepadev/gnome-blue
 
 - [x] Stop repeated low battery warnings when the reading bounces.
 - [x] Regression test, version bump, and changelog.
-- [ ] Merge, tag `v1.1.1`, and publish the GitHub release with the ZIP.
+- [x] Merge, tag `v1.1.1`, and publish the GitHub release with the ZIP.
 
 ## Previous release
 
