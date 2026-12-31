@@ -9,7 +9,7 @@ keep a dimmed icon for connecting paired headsets.
 
 ![Top bar with a headset at 12% battery and the menu open, showing Disconnect and Connect actions](./assets/image.png)
 
-**Version 1.1.0.** Tested on GNOME 51 (Wayland), in daily use on a desktop and in isolated headless sessions. GNOME 46 and 50 stay listed in metadata but were not separately re-tested for this release. Release steps are tracked in
+**Version 1.1.1.** Tested on GNOME 51 (Wayland), in daily use on a desktop and in isolated headless sessions. GNOME 46 and 50 stay listed in metadata but were not separately re-tested for this release. Release steps are tracked in
 [issue #2](https://github.com/dileepadev/gnome-bluetooth-headset-monitor/issues/2).
 
 ## Screenshots
@@ -79,8 +79,8 @@ logging out/in reloads Shell; `Alt + F2`, `r` applies only to supported X11 sess
   it arrives. If it takes longer, the notification shows "Battery: Unknown" and
   is updated in place when the battery arrives within the next minute.
 - Existing connections stay quiet at startup and after BlueZ recovery. A low
-  battery can warn at startup. A warning rearms after a known reading above the
-  threshold or a confirmed disconnect; missing readings and service restarts do
+  battery can warn at startup. A warning rearms after a known reading more than
+  5 points above the threshold or a confirmed disconnect; missing readings and service restarts do
   not rearm it. Notifications disabled in preferences take effect immediately.
 - The panel icon appears only while a compatible headset is connected, unless
   **Show when no headset is connected** is on; then a dimmed icon stays so

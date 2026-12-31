@@ -1,6 +1,6 @@
 # Versioning and release process
 
-Git releases use `MAJOR.MINOR.PATCH` tags, such as `v1.1.0`. The integer `version`
+Git releases use `MAJOR.MINOR.PATCH` tags, such as `v1.1.1`. The integer `version`
 in `metadata.json` is the GNOME extension update identifier; it is not a SemVer
 string. Check the previous distributed/published value before choosing its next
 integer value. Keep the extension UUID and GSettings schema/path stable so
@@ -26,7 +26,7 @@ extension ZIP.
    in live GNOME sessions, including persisted preferences.
 5. Review and commit the release changes on the feature/release branch, then merge
    through the repository's PR process.
-6. Tag the reviewed release as `v1.1.0` and publish a GitHub release with the
+6. Tag the reviewed release as `v1.1.1` and publish a GitHub release with the
    matching changelog and `dist/*.shell-extension.zip` asset.
 
 Published releases, their notes, and the install ZIPs are on the

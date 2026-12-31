@@ -13,6 +13,18 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
+## [v1.1.1] - 2026-12-31
+
+Version 1.1.1. Tracked in [issue #4](https://github.com/dileepadev/gnome-bluetooth-headset-monitor/issues/4).
+
+### Fixed
+
+- A battery reading that bounced around the low battery threshold repeated the warning on every drop. It now warns again only after the battery rises more than 5 points above the threshold, or after a reconnect.
+
+### Development
+
+- Updated the notification policy tests for the rearm margin.
+
 ## [v1.1.0] - 2026-11-15
 
 Version 1.1.0 (`version-name` in metadata; the integer `version` is managed by extensions.gnome.org). Tracked in [issue #2](https://github.com/dileepadev/gnome-bluetooth-headset-monitor/issues/2).
@@ -80,7 +92,8 @@ Version 1.1.0 (`version-name` in metadata; the integer `version` is managed by e
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
-[Unreleased]: https://github.com/dileepadev/gnome-bluetooth-headset-monitor/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/dileepadev/gnome-bluetooth-headset-monitor/compare/v1.1.1...HEAD
+[v1.1.1]: https://github.com/dileepadev/gnome-bluetooth-headset-monitor/releases/tag/v1.1.1
 [v1.1.0]: https://github.com/dileepadev/gnome-bluetooth-headset-monitor/releases/tag/v1.1.0
 [v1.0.1]: https://github.com/dileepadev/gnome-bluetooth-headset-monitor/releases/tag/v1.0.1
 [v1.0.0]: https://github.com/dileepadev/gnome-bluetooth-headset-monitor/releases/tag/v1.0.0
