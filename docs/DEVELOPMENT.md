@@ -22,8 +22,8 @@ with a mock BlueZ; see Compatibility below.
   timer identity. The extension injects timers and notification delivery, keeping
   this policy testable without GNOME Shell. Startup/recovery does not announce
   existing connections. Existing warnings survive temporary missing battery data
-  and BlueZ restarts; confirmed disconnect or recovery above the current threshold
-  rearms them. Startup may produce one low-battery warning per low device. Muting
+  and BlueZ restarts; confirmed disconnect or recovery more than 5 points above the
+  current threshold rearms them. Startup may produce one low-battery warning per low device. Muting
   cancels queued messages; unmuting can report an as-yet unreported low battery.
 - `extension.js` owns the settings, manager, indicator, and policy lifetimes.
   `disable()` is synchronous and also handles incomplete initialization.

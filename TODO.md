@@ -1,5 +1,13 @@
 # TODO
 
+Release v1.1.1 is tracked in [issue #4](https://github.com/dileepadev/gnome-bluetooth-headset-monitor/issues/4).
+
+- [x] Stop repeated low battery warnings when the reading bounces.
+- [x] Regression test, version bump, and changelog.
+- [ ] Merge, tag `v1.1.1`, and publish the GitHub release with the ZIP.
+
+## Previous release
+
 Release v1.1.0 is tracked in [issue #2](https://github.com/dileepadev/gnome-bluetooth-headset-monitor/issues/2). All planned work is done and v1.1.0 is released (2026-11-15).
 
 - [x] GNOME 51 support, asynchronous BlueZ startup and recovery, and reliable device handling.
