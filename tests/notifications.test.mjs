@@ -69,10 +69,15 @@ for (const cause of ['mute', 'service-loss', 'destroy']) {
     f.update([], {ready: false});
     f.update([headset(0)]);
     assert.equal(f.messages.length, 1, 'Service recovery does not repeat an existing battery warning');
-    f.update([headset(16)]);
+    f.update([headset(20)]);
+    f.update([headset(10)]);
+    f.update([headset(20)]);
+    f.update([headset(10)]);
+    assert.equal(f.messages.length, 1, 'A reading that bounces around the threshold warns once');
+    f.update([headset(21)]);
     f.update([headset(15)]);
-    assert.equal(f.messages.length, 2, 'Recovery above threshold rearms');
-    f.update([headset(15)], {threshold: 10});
+    assert.equal(f.messages.length, 2, 'Recovery clearly above threshold rearms');
+    f.update([headset(15)], {threshold: 9});
     f.update([headset(15)], {threshold: 20});
     assert.equal(f.messages.length, 3, 'Threshold changes follow the same rearming policy');
 }
