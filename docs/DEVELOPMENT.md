@@ -92,11 +92,7 @@ freshly compiled schemas, and compiled `po/*.po` catalogs. The same inputs and
 toolchain produce the same ZIP bytes. npm tools, tests, docs, and CI files are
 excluded. GNU gettext is needed when packaging translated catalogs.
 
-ESLint is a development dependency. Its minimatch dependency is temporarily
-pinned to 11.0.1 via an override to address
-[GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249).
-Revisit the override once upstream ESLint accepts the patched major version;
-verify lint behavior when changing it. No npm dependencies ship in the extension.
+ESLint is the only development dependency. No npm dependencies ship in the extension.
 
 ## Current automated evidence
 
